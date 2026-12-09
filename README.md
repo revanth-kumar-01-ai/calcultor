@@ -1,17 +1,19 @@
-# Addition API
+# Calculator API
 
-A small FastAPI service that performs addition only.
+A small FastAPI service for addition and subtraction.
 
 ## Project structure
 
 ```text
 app/
 ├── api/routes/addition.py
+├── api/routes/subtraction.py
 ├── schemas/addition.py
+├── schemas/subtraction.py
 ├── services/calculator.py
 └── main.py
 tests/
-└── test_addition.py
+└── test_subtraction.py
 ```
 
 ## Setup
@@ -30,7 +32,7 @@ uvicorn app.main:app --reload
 
 Open the interactive API documentation at <http://127.0.0.1:8000/docs>.
 
-## Endpoint
+## Endpoints
 
 `POST /api/v1/addition`
 
@@ -51,8 +53,11 @@ Response:
 }
 ```
 
+`POST /api/v1/subtraction` subtracts `b` from `a`. For example, sending
+`{"a": 10, "b": 5}` returns `{"result": 5.0}`.
+
 ## Test
 
 ```powershell
-pytest
+python -m pytest
 ```
