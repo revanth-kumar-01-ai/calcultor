@@ -27,10 +27,30 @@ pip install -r requirements.txt
 ## Run
 
 ```powershell
-uvicorn app.main:app --reload
+uvicorn app.main:app --reload --port 8030
 ```
 
-Open the interactive API documentation at <http://127.0.0.1:8000/docs>.
+Open the interactive API documentation at <http://127.0.0.1:8030/docs>.
+
+## Run with Docker Compose
+
+Build and start the API in the background:
+
+```powershell
+docker compose up -d --build
+```
+
+Check its status:
+
+```powershell
+docker compose ps
+```
+
+Stop the API:
+
+```powershell
+docker compose down
+```
 
 ## Endpoints
 
