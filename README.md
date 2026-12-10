@@ -1,14 +1,16 @@
 # Calculator API
 
-A small FastAPI service for addition and subtraction.
+A small FastAPI service for addition, subtraction, and multiplication.
 
 ## Project structure
 
 ```text
 app/
 ├── api/routes/addition.py
+├── api/routes/multiplication.py
 ├── api/routes/subtraction.py
 ├── schemas/addition.py
+├── schemas/multiplication.py
 ├── schemas/subtraction.py
 ├── services/calculator.py
 └── main.py
@@ -75,6 +77,9 @@ Response:
 
 `POST /api/v1/subtraction` subtracts `b` from `a`. For example, sending
 `{"a": 10, "b": 5}` returns `{"result": 5.0}`.
+
+`POST /api/v1/multiplication` multiplies `a` by `b`. For example, sending
+`{"a": 10, "b": 5}` returns `{"result": 50.0}`.
 
 ## Test
 
